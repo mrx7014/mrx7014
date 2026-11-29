@@ -1,9 +1,9 @@
 {
- "key": "19afab57",
- "stars": 222,
- "contributions": 365,
- "repos": 43,
- "followers": 160,
+ "key": "72440750",
+ "stars": 228,
+ "contributions": 375,
+ "repos": 46,
+ "followers": 166,
  "languages": [
   [
    "C",
@@ -15,11 +15,11 @@
   ],
   [
    "Java",
-   6982901
+   7666329
   ],
   [
    "Kotlin",
-   2988849
+   3106875
   ],
   [
    "Perl",
@@ -37,7 +37,59 @@
  "days": [
   [
    {
-    "c": 4,
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 1,
     "day": 25,
     "today": false
    },
@@ -52,99 +104,23 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 28,
     "today": false
-   },
+   }
+  ],
+  [
    {
-    "c": 2,
+    "c": 0,
     "day": 29,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 31,
-    "today": false
-   }
-  ],
-  [
-   {
-    "c": 0,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 5,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 7,
-    "today": false
-   }
-  ],
-  [
-   {
-    "c": 0,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 12,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 13,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 14,
     "today": true
-   }
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
@@ -180,7 +156,7 @@
    "url": "https://github.com/mrx7014/TermuxKDE",
    "text": "KDE Plasma Desktop — right inside your Termux.",
    "fork": false,
-   "stars": 12,
+   "stars": 14,
    "language": "Shell",
    "topics": []
   },
@@ -228,21 +204,21 @@
    ]
   },
   {
+   "name": "TermuxKDE",
+   "url": "https://github.com/mrx7014/TermuxKDE",
+   "text": "KDE Plasma Desktop — right inside your Termux.",
+   "fork": false,
+   "stars": 14,
+   "language": "Shell",
+   "topics": []
+  },
+  {
    "name": "Ubuntu_on_Segfault",
    "url": "https://github.com/mrx7014/Ubuntu_on_Segfault",
    "text": "A guide to install ubuntu on segfault server // \"Check this repo if you don't know it\" https://github.com/mrx7014/SSH-KaliLinux",
    "fork": false,
    "stars": 14,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "TermuxKDE",
-   "url": "https://github.com/mrx7014/TermuxKDE",
-   "text": "KDE Plasma Desktop — right inside your Termux.",
-   "fork": false,
-   "stars": 12,
-   "language": "Shell",
    "topics": []
   },
   {
@@ -253,6 +229,20 @@
    "stars": 5,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "MY_Kali-Nethunter-Fixes",
+   "url": "https://github.com/mrx7014/MY_Kali-Nethunter-Fixes",
+   "text": "A collection of fixes and packages for Kali NetHunter, including APT repairs and a KernelSU-Next/APatch-compatible NetHunter installer patch.",
+   "fork": false,
+   "stars": 5,
+   "language": "Shell",
+   "topics": [
+    "android-root",
+    "kernelsu",
+    "nethunter",
+    "apt-fixes"
+   ]
   },
   {
    "name": "Verifone_Vx520_Firmware",
@@ -282,6 +272,15 @@
    "topics": []
   },
   {
+   "name": "OneUFy",
+   "url": "https://github.com/mrx7014/OneUFy",
+   "text": "Take OneUI to another level",
+   "fork": false,
+   "stars": 4,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "NoSleep-Termux",
    "url": "https://github.com/mrx7014/NoSleep-Termux",
    "text": "A simple Bash script to prevent Termux from sleeping in the background (due to Android UI limitations).",
@@ -291,18 +290,13 @@
    "topics": []
   },
   {
-   "name": "MY_Kali-Nethunter-Fixes",
-   "url": "https://github.com/mrx7014/MY_Kali-Nethunter-Fixes",
-   "text": "A collection of fixes and packages for Kali NetHunter, including APT repairs and a KernelSU-Next/APatch-compatible NetHunter installer patch.",
+   "name": "SpoofingCollection",
+   "url": "https://github.com/mrx7014/SpoofingCollection",
+   "text": "A collection of Magisk root modules and LSPosed (Xposed) modules for spoofing Android device fingerprints (manufacturer, model, build props, etc.) to appear as different devices.",
    "fork": false,
    "stars": 4,
-   "language": "Shell",
-   "topics": [
-    "android-root",
-    "kernelsu",
-    "nethunter",
-    "apt-fixes"
-   ]
+   "language": "Java",
+   "topics": []
   },
   {
    "name": "SuperMario-Tweaker",
@@ -320,15 +314,6 @@
    "fork": false,
    "stars": 3,
    "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "SpoofingCollection",
-   "url": "https://github.com/mrx7014/SpoofingCollection",
-   "text": "A collection of Magisk root modules and LSPosed (Xposed) modules for spoofing Android device fingerprints (manufacturer, model, build props, etc.) to appear as different devices.",
-   "fork": false,
-   "stars": 3,
-   "language": "Java",
    "topics": []
   },
   {
@@ -413,15 +398,6 @@
    "topics": []
   },
   {
-   "name": "OneUFy",
-   "url": "https://github.com/mrx7014/OneUFy",
-   "text": "Take OneUI to another level",
-   "fork": false,
-   "stars": 2,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "DOOMeKERNEL",
    "url": "https://github.com/mrx7014/DOOMeKERNEL",
    "text": "",
@@ -446,6 +422,33 @@
    "fork": false,
    "stars": 2,
    "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "NagramXF-SFW",
+   "url": "https://github.com/mrx7014/NagramXF-SFW",
+   "text": "A fork of NagramX with additional features. // (SFM Version) that hides any NSFW content ex (stickers, profile pics. media, etc...)",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "ghostlock-app",
+   "url": "https://github.com/mrx7014/ghostlock-app",
+   "text": "GhostLock One-Tap Execution App (CVE-2026-43499)",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "DirtyFrag",
+   "url": "https://github.com/mrx7014/DirtyFrag",
+   "text": "Ephemeral root via the CVE-2026-43284 page-cache exploit",
+   "fork": true,
+   "stars": 1,
+   "language": "Java",
    "topics": []
   },
   {

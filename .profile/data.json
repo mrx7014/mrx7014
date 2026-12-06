@@ -1,9 +1,9 @@
 {
- "key": "72440750",
- "stars": 228,
- "contributions": 375,
- "repos": 46,
- "followers": 166,
+ "key": "6233e69d",
+ "stars": 229,
+ "contributions": 398,
+ "repos": 49,
+ "followers": 167,
  "languages": [
   [
    "C",
@@ -15,11 +15,11 @@
   ],
   [
    "Java",
-   7666329
+   9258740
   ],
   [
    "Kotlin",
-   3106875
+   3604464
   ],
   [
    "Perl",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 15,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 16,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 17,
-    "today": false
-   },
-   {
-    "c": 10,
-    "day": 18,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 19,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 20,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 21,
-    "today": false
-   }
-  ],
   [
    {
     "c": 1,
@@ -113,6 +76,43 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
     "today": true
    },
    null,
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 3,
   "longest": 11
  },
  "pins": [
@@ -152,15 +152,6 @@
    "topics": []
   },
   {
-   "name": "TermuxKDE",
-   "url": "https://github.com/mrx7014/TermuxKDE",
-   "text": "KDE Plasma Desktop — right inside your Termux.",
-   "fork": false,
-   "stars": 14,
-   "language": "Shell",
-   "topics": []
-  },
-  {
    "name": "arfix",
    "url": "https://github.com/mrx7014/arfix",
    "text": "Fix broken Arabic text rendering in the terminal",
@@ -170,21 +161,30 @@
    "topics": []
   },
   {
-   "name": "YTBlocker-extention",
-   "url": "https://github.com/mrx7014/YTBlocker-extention",
-   "text": "A lightweight browser extension for hiding videos, comments, search results, channel cards, playlists, and other YouTube content from channels you choose to block.",
-   "fork": false,
-   "stars": 2,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
    "name": "MRXHalawa-Patches",
    "url": "https://github.com/mrx7014/MRXHalawa-Patches",
    "text": "MRX Halawa Patches",
    "fork": false,
    "stars": 2,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "GoFile-Uploder-Website",
+   "url": "https://github.com/mrx7014/GoFile-Uploder-Website",
+   "text": "A clean, fast web interface for uploading files to GoFile and getting a shareable link in seconds.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "admin-bypass",
+   "url": "https://github.com/mrx7014/admin-bypass",
+   "text": "A tiny Windows batch script that launches any program **without** triggering its built-in \"Run as administrator\" request — forcing it to start with standard (non-elevated) privileges instead.",
+   "fork": false,
+   "stars": 0,
+   "language": "Batchfile",
    "topics": []
   }
  ],
@@ -479,6 +479,15 @@
    "topics": []
   },
   {
+   "name": "Equlizer-Extention",
+   "url": "https://github.com/mrx7014/Equlizer-Extention",
+   "text": "A lightweight Chrome extension for YouTube echo, reverb, bass boost, and audio controls",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "overlay-translator",
    "url": "https://github.com/mrx7014/overlay-translator",
    "text": "无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).",
@@ -596,12 +605,30 @@
    "topics": []
   },
   {
-   "name": "Equlizer-Extention",
-   "url": "https://github.com/mrx7014/Equlizer-Extention",
-   "text": "A lightweight Chrome extension for YouTube echo, reverb, bass boost, and audio controls",
+   "name": "monogram",
+   "url": "https://github.com/mrx7014/monogram",
+   "text": "Telegram client for Android",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "admin-bypass",
+   "url": "https://github.com/mrx7014/admin-bypass",
+   "text": "A tiny Windows batch script that launches any program **without** triggering its built-in \"Run as administrator\" request — forcing it to start with standard (non-elevated) privileges instead.",
    "fork": false,
    "stars": 0,
-   "language": "JavaScript",
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "craftanything-cloudshell",
+   "url": "https://github.com/mrx7014/craftanything-cloudshell",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
    "topics": []
   },
   {

@@ -1,8 +1,8 @@
 {
- "key": "6233e69d",
- "stars": 229,
- "contributions": 398,
- "repos": 49,
+ "key": "400d77e1",
+ "stars": 232,
+ "contributions": 412,
+ "repos": 52,
  "followers": 167,
  "languages": [
   [
@@ -10,16 +10,16 @@
    828670593
   ],
   [
+   "Java",
+   10902073
+  ],
+  [
    "Assembly",
    10027035
   ],
   [
-   "Java",
-   9258740
-  ],
-  [
    "Kotlin",
-   3604464
+   4081350
   ],
   [
    "Perl",
@@ -27,7 +27,7 @@
   ],
   [
    "Python",
-   964837
+   1029855
   ],
   [
    "TypeScript",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 1,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -111,8 +74,45 @@
   ],
   [
    {
-    "c": 1,
+    "c": 4,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 6,
+    "day": 13,
     "today": true
    },
    null,
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 10,
   "longest": 11
  },
  "pins": [
@@ -179,12 +179,12 @@
    "topics": []
   },
   {
-   "name": "admin-bypass",
-   "url": "https://github.com/mrx7014/admin-bypass",
-   "text": "A tiny Windows batch script that launches any program **without** triggering its built-in \"Run as administrator\" request — forcing it to start with standard (non-elevated) privileges instead.",
+   "name": "SpoofingCollection",
+   "url": "https://github.com/mrx7014/SpoofingCollection",
+   "text": "A collection of Magisk root modules and LSPosed (Xposed) modules for spoofing Android device fingerprints (manufacturer, model, build props, etc.) to appear as different devices.",
    "fork": false,
-   "stars": 0,
-   "language": "Batchfile",
+   "stars": 6,
+   "language": "Java",
    "topics": []
   }
  ],
@@ -219,6 +219,15 @@
    "fork": false,
    "stars": 14,
    "language": null,
+   "topics": []
+  },
+  {
+   "name": "SpoofingCollection",
+   "url": "https://github.com/mrx7014/SpoofingCollection",
+   "text": "A collection of Magisk root modules and LSPosed (Xposed) modules for spoofing Android device fingerprints (manufacturer, model, build props, etc.) to appear as different devices.",
+   "fork": false,
+   "stars": 6,
+   "language": "Java",
    "topics": []
   },
   {
@@ -287,15 +296,6 @@
    "fork": false,
    "stars": 4,
    "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "SpoofingCollection",
-   "url": "https://github.com/mrx7014/SpoofingCollection",
-   "text": "A collection of Magisk root modules and LSPosed (Xposed) modules for spoofing Android device fingerprints (manufacturer, model, build props, etc.) to appear as different devices.",
-   "fork": false,
-   "stars": 4,
-   "language": "Java",
    "topics": []
   },
   {
@@ -422,6 +422,51 @@
    "fork": false,
    "stars": 2,
    "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "android_packages_services_OmniJaws",
+   "url": "https://github.com/mrx7014/android_packages_services_OmniJaws",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "powershell",
+   "url": "https://github.com/mrx7014/powershell",
+   "text": "The Windows PowerShell Module is a tool that integrates PowerShell functionality into Android devices via the Magisk framework, allowing users to run PowerShell scripts and commands directly on their rooted devices.",
+   "fork": true,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "Droidspaces-rootfs-Desktop-builder",
+   "url": "https://github.com/mrx7014/Droidspaces-rootfs-Desktop-builder",
+   "text": "为 Droidspaces 用户打造带硬件加速的桌面环境",
+   "fork": true,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "monogram",
+   "url": "https://github.com/mrx7014/monogram",
+   "text": "Telegram client for Android",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "admin-bypass",
+   "url": "https://github.com/mrx7014/admin-bypass",
+   "text": "A tiny Windows batch script that launches any program **without** triggering its built-in \"Run as administrator\" request — forcing it to start with standard (non-elevated) privileges instead.",
+   "fork": false,
+   "stars": 1,
+   "language": "Batchfile",
    "topics": []
   },
   {
@@ -602,24 +647,6 @@
    "fork": true,
    "stars": 1,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "monogram",
-   "url": "https://github.com/mrx7014/monogram",
-   "text": "Telegram client for Android",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "admin-bypass",
-   "url": "https://github.com/mrx7014/admin-bypass",
-   "text": "A tiny Windows batch script that launches any program **without** triggering its built-in \"Run as administrator\" request — forcing it to start with standard (non-elevated) privileges instead.",
-   "fork": false,
-   "stars": 0,
-   "language": "Batchfile",
    "topics": []
   },
   {

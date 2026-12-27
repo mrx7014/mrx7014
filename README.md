@@ -1,27 +1,98 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="FAHHHHHHHHHHHH mrx7014"></picture>
+<img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/terminal.svg" width="640" alt="mrx7014: Android developer from Egypt">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="32.840%" alt=""></picture><a href="https://www.reddit.com/user/mrx70140x/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="15.480%" alt="reddit"></picture></a><a href="https://www.instagram.com/kareemthegreatt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="18.836%" alt="instagram"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="32.840%" alt=""></picture>
+[![Website](https://img.shields.io/badge/Website-cba6f7?style=for-the-badge&logo=githubpages&logoColor=1e1e2e)](https://mrx7014.github.io) [![Telegram](https://img.shields.io/badge/Telegram-89b4fa?style=for-the-badge&logo=telegram&logoColor=1e1e2e)](https://t.me/mrxlabx) [![Reddit](https://img.shields.io/badge/Reddit-a6e3a1?style=for-the-badge&logo=reddit&logoColor=1e1e2e)](https://www.reddit.com/user/mrx70140x/) [![Instagram](https://img.shields.io/badge/Instagram-fab387?style=for-the-badge&logo=instagram&logoColor=1e1e2e)](https://www.instagram.com/kareemthegreatt)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
-
-<a href="https://github.com/mrx7014/SSH-KaliLinux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ssh-kalilinux-dark.svg"><img src="assets/project-ssh-kalilinux-light.svg" width="49%" alt="SSH-KaliLinux"></picture></a>&nbsp;<a href="https://github.com/mrx7014/WebGetter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-webgetter-dark.svg"><img src="assets/project-webgetter-light.svg" width="49%" alt="WebGetter"></picture></a>
-
-<a href="https://github.com/mrx7014/TermuxKDE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-termuxkde-dark.svg"><img src="assets/project-termuxkde-light.svg" width="49%" alt="TermuxKDE"></picture></a>&nbsp;<a href="https://github.com/mrx7014/arfix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-arfix-dark.svg"><img src="assets/project-arfix-light.svg" width="49%" alt="arfix"></picture></a>
-
-<a href="https://github.com/mrx7014/YTBlocker-extention"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ytblocker-extention-dark.svg"><img src="assets/project-ytblocker-extention-light.svg" width="49%" alt="YTBlocker-extention"></picture></a>&nbsp;<a href="https://github.com/mrx7014/MRXHalawa-Patches"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mrxhalawa-patches-dark.svg"><img src="assets/project-mrxhalawa-patches-light.svg" width="49%" alt="MRXHalawa-Patches"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
-
-<a href="https://mrx7014.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/mrx7014?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
-
-<a href="https://metawka.github.io/expressive-profile/?from=mrx7014"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+![Followers](https://img.shields.io/github/followers/mrx7014?style=for-the-badge&logo=github&logoColor=cba6f7&label=Followers&labelColor=1e1e2e&color=cba6f7) ![Stars](https://img.shields.io/github/stars/mrx7014?affiliations=OWNER?style=for-the-badge&logo=starship&logoColor=f9e2af&label=Stars&labelColor=1e1e2e&color=f9e2af) ![SSH-Kali forks](https://img.shields.io/github/forks/mrx7014/SSH-KaliLinux?style=for-the-badge&logo=github&logoColor=89b4fa&label=SSH-Kali%20forks&labelColor=1e1e2e&color=89b4fa) ![Last commit](https://img.shields.io/github/last-commit/mrx7014/Aivo?style=for-the-badge&logo=git&logoColor=a6e3a1&label=Last%20commit&labelColor=1e1e2e&color=a6e3a1) ![Profile views](https://komarev.com/ghpvc/?username=mrx7014&style=for-the-badge&color=cba6f7&label=VIEWS)
 
 </div>
+
+## 👋 About me
+
+I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart: ROMs, kernels, recoveries, root modules and the apps on top of them. Most of it happens on a **Galaxy A05s running Termux**, so if it works here, it was tested the hard way.
+
+- 🔧 I build apps, Magisk / KernelSU modules, LSPosed modules and patches
+- 🖥️ I also work with Linux, Windows and servers
+- 🌱 Now learning Kotlin, Bash and bug bounty
+- 🤝 Part of [FOSS-Egypt](https://github.com/FOSS-Egypt)
+
+## 🛠️ Toolbox
+
+**Languages**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-f5c2e7?style=for-the-badge&logo=kotlin&logoColor=1e1e2e) ![Java](https://img.shields.io/badge/Java-94e2d5?style=for-the-badge&logo=openjdk&logoColor=1e1e2e) ![Python](https://img.shields.io/badge/Python-f9e2af?style=for-the-badge&logo=python&logoColor=1e1e2e) ![Bash](https://img.shields.io/badge/Bash-cba6f7?style=for-the-badge&logo=gnubash&logoColor=1e1e2e) ![JavaScript](https://img.shields.io/badge/JavaScript-89b4fa?style=for-the-badge&logo=javascript&logoColor=1e1e2e) ![TypeScript](https://img.shields.io/badge/TypeScript-a6e3a1?style=for-the-badge&logo=typescript&logoColor=1e1e2e)
+
+**Android**
+
+![Android](https://img.shields.io/badge/Android-fab387?style=for-the-badge&logo=android&logoColor=1e1e2e) ![Android Studio](https://img.shields.io/badge/Android%20Studio-f5c2e7?style=for-the-badge&logo=androidstudio&logoColor=1e1e2e) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-94e2d5?style=for-the-badge&logo=jetpackcompose&logoColor=1e1e2e) ![Material 3](https://img.shields.io/badge/Material%203-f9e2af?style=for-the-badge&logo=materialdesign&logoColor=1e1e2e) ![Magisk](https://img.shields.io/badge/Magisk-cba6f7?style=for-the-badge&logo=magisk&logoColor=1e1e2e) ![KernelSU](https://img.shields.io/badge/KernelSU-89b4fa?style=for-the-badge) ![LSPosed](https://img.shields.io/badge/LSPosed-a6e3a1?style=for-the-badge)
+
+**Systems**
+
+![Linux](https://img.shields.io/badge/Linux-fab387?style=for-the-badge&logo=linux&logoColor=1e1e2e) ![Kali](https://img.shields.io/badge/Kali-f5c2e7?style=for-the-badge&logo=kalilinux&logoColor=1e1e2e) ![Ubuntu](https://img.shields.io/badge/Ubuntu-94e2d5?style=for-the-badge&logo=ubuntu&logoColor=1e1e2e) ![Windows](https://img.shields.io/badge/Windows-f9e2af?style=for-the-badge) ![Termux](https://img.shields.io/badge/Termux-cba6f7?style=for-the-badge&logo=gnometerminal&logoColor=1e1e2e) ![Docker](https://img.shields.io/badge/Docker-89b4fa?style=for-the-badge&logo=docker&logoColor=1e1e2e)
+
+**Workflow**
+
+![Git](https://img.shields.io/badge/Git-a6e3a1?style=for-the-badge&logo=git&logoColor=1e1e2e) ![GitHub](https://img.shields.io/badge/GitHub-fab387?style=for-the-badge&logo=github&logoColor=1e1e2e) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-f5c2e7?style=for-the-badge&logo=githubactions&logoColor=1e1e2e) ![Vercel](https://img.shields.io/badge/Vercel-94e2d5?style=for-the-badge&logo=vercel&logoColor=1e1e2e)
+
+## 🚀 My work
+
+### 📱 Android apps
+
+| Project | What it does | Stars |
+|:--|:--|:-:|
+| [**Aivo**](https://github.com/mrx7014/Aivo) | Private, native AI chat client with Arabic and English | ![stars](https://img.shields.io/github/stars/mrx7014/Aivo?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**dlpDroid**](https://github.com/mrx7014/dlpDroid) | yt-dlp GUI built with Jetpack Compose | ![stars](https://img.shields.io/github/stars/mrx7014/dlpDroid?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+
+### 🧩 Modules and patches
+
+| Project | What it does | Stars |
+|:--|:--|:-:|
+| [**SpoofingCollection**](https://github.com/mrx7014/SpoofingCollection) | Device spoofing with Magisk and LSPosed | ![stars](https://img.shields.io/github/stars/mrx7014/SpoofingCollection?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**MRXHalawa-Patches**](https://github.com/mrx7014/MRXHalawa-Patches) | My own app patches | ![stars](https://img.shields.io/github/stars/mrx7014/MRXHalawa-Patches?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**mrxhalawa-patches-module**](https://github.com/mrx7014/mrxhalawa-patches-module) | Root module builds for the patches | ![stars](https://img.shields.io/github/stars/mrx7014/mrxhalawa-patches-module?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+
+### 🐧 Termux and Linux
+
+| Project | What it does | Stars |
+|:--|:--|:-:|
+| [**SSH-KaliLinux**](https://github.com/mrx7014/SSH-KaliLinux) | Free Kali Linux over SSH | ![stars](https://img.shields.io/github/stars/mrx7014/SSH-KaliLinux?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**TermuxKDE**](https://github.com/mrx7014/TermuxKDE) | KDE Plasma desktop inside Termux | ![stars](https://img.shields.io/github/stars/mrx7014/TermuxKDE?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**arfix**](https://github.com/mrx7014/arfix) | Fixes broken Arabic text in the terminal | ![stars](https://img.shields.io/github/stars/mrx7014/arfix?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**MY_Kali-Nethunter-Fixes**](https://github.com/mrx7014/MY_Kali-Nethunter-Fixes) | Fixes and packages for Kali NetHunter | ![stars](https://img.shields.io/github/stars/mrx7014/MY_Kali-Nethunter-Fixes?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**android_ndk_sdk_installer**](https://github.com/mrx7014/android_ndk_sdk_installer) | Android NDK and SDK installer for Linux | ![stars](https://img.shields.io/github/stars/mrx7014/android_ndk_sdk_installer?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**NoSleep-Termux**](https://github.com/mrx7014/NoSleep-Termux) | Keeps Termux awake in the background | ![stars](https://img.shields.io/github/stars/mrx7014/NoSleep-Termux?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**SPSS_Android**](https://github.com/mrx7014/SPSS_Android) | Installs IBM SPSS on Android | ![stars](https://img.shields.io/github/stars/mrx7014/SPSS_Android?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+
+### ☁️ Servers and cloud
+
+| Project | What it does | Stars |
+|:--|:--|:-:|
+| [**Ubuntu_on_Segfault**](https://github.com/mrx7014/Ubuntu_on_Segfault) | Guide to Ubuntu on a Segfault server | ![stars](https://img.shields.io/github/stars/mrx7014/Ubuntu_on_Segfault?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**FreeServer-JupyterNotebook**](https://github.com/mrx7014/FreeServer-JupyterNotebook) | Linux server through Jupyter notebooks | ![stars](https://img.shields.io/github/stars/mrx7014/FreeServer-JupyterNotebook?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Servers-Setup-Script**](https://github.com/mrx7014/Servers-Setup-Script) | Server setup script | ![stars](https://img.shields.io/github/stars/mrx7014/Servers-Setup-Script?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**QuickDesk**](https://github.com/mrx7014/QuickDesk) | Disposable remote desktop in one command | ![stars](https://img.shields.io/github/stars/mrx7014/QuickDesk?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+
+### 🌐 Web, bots and utilities
+
+| Project | What it does | Stars |
+|:--|:--|:-:|
+| [**GoFile-Uploder-Website**](https://github.com/mrx7014/GoFile-Uploder-Website) | Web uploader for GoFile | ![stars](https://img.shields.io/github/stars/mrx7014/GoFile-Uploder-Website?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**GofileUploader-TGBot**](https://github.com/mrx7014/GofileUploader-TGBot) | Telegram bot that uploads to GoFile | ![stars](https://img.shields.io/github/stars/mrx7014/GofileUploader-TGBot?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**YTBlocker-extention**](https://github.com/mrx7014/YTBlocker-extention) | Hides YouTube channels you block | ![stars](https://img.shields.io/github/stars/mrx7014/YTBlocker-extention?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Equlizer-Extention**](https://github.com/mrx7014/Equlizer-Extention) | Echo, reverb and bass boost for YouTube | ![stars](https://img.shields.io/github/stars/mrx7014/Equlizer-Extention?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**FontMerger**](https://github.com/mrx7014/FontMerger) | Merges fonts into one | ![stars](https://img.shields.io/github/stars/mrx7014/FontMerger?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**WebGetter**](https://github.com/mrx7014/WebGetter) | Gets a website’s source code (FOSS-Egypt fork) | ![stars](https://img.shields.io/github/stars/mrx7014/WebGetter?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**TGCleaner-BOT**](https://github.com/mrx7014/TGCleaner-BOT) | Removes non-admin members from Telegram groups | ![stars](https://img.shields.io/github/stars/mrx7014/TGCleaner-BOT?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**estock-pharmacy-mobile**](https://github.com/mrx7014/estock-pharmacy-mobile) | Mobile pharmacy inventory app | ![stars](https://img.shields.io/github/stars/mrx7014/estock-pharmacy-mobile?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**yt-dlp-android**](https://github.com/mrx7014/yt-dlp-android) | yt-dlp on Android | ![stars](https://img.shields.io/github/stars/mrx7014/yt-dlp-android?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Verifone_Vx520_Firmware**](https://github.com/mrx7014/Verifone_Vx520_Firmware) | Firmware for the Vx520 payment terminal | ![stars](https://img.shields.io/github/stars/mrx7014/Verifone_Vx520_Firmware?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+
+## 📊 Stats
+
+<p align="center"><img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/stats.svg" width="640" alt="stats"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/trophies.svg" width="640" alt="trophies"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/langs.svg" width="640" alt="langs"></p>
+

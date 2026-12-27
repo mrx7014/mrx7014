@@ -39,7 +39,7 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 
 ## 🚀 My work
 
-### ![Android](https://img.shields.io/badge/--3DDC84?style=flat-square&logo=android&logoColor=white) Android apps
+### <img src="./assets/icons/android.svg" width="20" height="20" alt="Android"> Android apps
 
 | Project | What it does | Stars |
 |:--|:--|:-:|
@@ -50,7 +50,7 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**NagramXF-SFW**](https://github.com/mrx7014/NagramXF-SFW) | NagramXF fork with configurable NSFW media filtering | ![stars](https://img.shields.io/github/stars/mrx7014/NagramXF-SFW?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**overlay-translator**](https://github.com/mrx7014/overlay-translator) | On-screen translator, no root (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/overlay-translator?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
-### ![Magisk](https://img.shields.io/badge/--00AF9C?style=flat-square&logo=magisk&logoColor=white) Modules and patches
+### <img src="./assets/icons/magisk.svg" width="20" height="20" alt="Magisk"> Modules and patches
 
 | Project | What it does | Stars |
 |:--|:--|:-:|
@@ -62,7 +62,7 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**nomount**](https://github.com/mrx7014/nomount) | VFS path redirection for Android kernels (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/nomount?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**specter**](https://github.com/mrx7014/specter) | Play Integrity and root hiding stack (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/specter?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
-### ![Linux](https://img.shields.io/badge/--FCC624?style=flat-square&logo=linux&logoColor=black) Termux and Linux
+### <img src="./assets/icons/linux.svg" width="20" height="20" alt="Linux"> Termux and Linux
 
 | Project | What it does | Stars |
 |:--|:--|:-:|
@@ -77,13 +77,13 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**Iris-AI_TERMUX-NATIVE**](https://github.com/mrx7014/Iris-AI_TERMUX-NATIVE) | Iris AI running natively in Termux (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/Iris-AI_TERMUX-NATIVE?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**fart-it**](https://github.com/mrx7014/fart-it) | Find and replace text from the command line (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/fart-it?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
-### ![Windows](https://img.shields.io/badge/--0078D4?style=flat-square&logo=windows&logoColor=white) Windows utilities
+### <img src="./assets/icons/windows.svg" width="20" height="20" alt="Windows"> Windows utilities
 
 | Project | What it does | Stars |
 |:--|:--|:-:|
 | [**admin-bypass**](https://github.com/mrx7014/admin-bypass) | Launches Windows apps at the caller's privilege level without requesting elevation | ![stars](https://img.shields.io/github/stars/mrx7014/admin-bypass?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
-### ![Ubuntu](https://img.shields.io/badge/--E95420?style=flat-square&logo=ubuntu&logoColor=white) Servers and cloud
+### <img src="./assets/icons/ubuntu.svg" width="20" height="20" alt="Ubuntu"> Servers and cloud
 
 | Project | What it does | Stars |
 |:--|:--|:-:|
@@ -94,7 +94,7 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**Crave-Fixer**](https://github.com/mrx7014/Crave-Fixer) | Fixes for working on Crave servers | ![stars](https://img.shields.io/github/stars/mrx7014/Crave-Fixer?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**Crave-SuperUser**](https://github.com/mrx7014/Crave-SuperUser) | Ubuntu in QEMU without limits | ![stars](https://img.shields.io/github/stars/mrx7014/Crave-SuperUser?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
-### ![HTML5](https://img.shields.io/badge/--E34F26?style=flat-square&logo=html5&logoColor=white) ![Telegram](https://img.shields.io/badge/--26A5E4?style=flat-square&logo=telegram&logoColor=white) Web, bots and utilities
+### <img src="./assets/icons/html5.svg" width="20" height="20" alt="HTML5"> <img src="./assets/icons/telegram.svg" width="20" height="20" alt="Telegram"> Web, bots and utilities
 
 | Project | What it does | Stars |
 |:--|:--|:-:|

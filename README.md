@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/wave.svg" width="760" alt="">
-
 <img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/terminal.svg" width="760" alt="mrx7014: Android developer from Egypt">
 
 [![Website](https://img.shields.io/badge/Website-cba6f7?style=for-the-badge&logo=githubpages&logoColor=1e1e2e)](https://mrx7014.github.io) [![Telegram](https://img.shields.io/badge/Telegram-89b4fa?style=for-the-badge&logo=telegram&logoColor=1e1e2e)](https://t.me/mrxlabx) [![Reddit](https://img.shields.io/badge/Reddit-a6e3a1?style=for-the-badge&logo=reddit&logoColor=1e1e2e)](https://www.reddit.com/user/mrx70140x/) [![Instagram](https://img.shields.io/badge/Instagram-fab387?style=for-the-badge&logo=instagram&logoColor=1e1e2e)](https://www.instagram.com/kareemthegreatt)
@@ -108,10 +106,18 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 
 ## 📊 Stats
 
-<p align="center"><img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/stats.svg" width="640" alt="stats"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=mrx7014&show_icons=true&include_all_commits=true&rank_icon=github&theme=catppuccin_mocha&hide_border=true">
+    <img src="https://github-stats-extended.vercel.app/api?username=mrx7014&show_icons=true&include_all_commits=true&rank_icon=github&theme=catppuccin_mocha&hide_border=true" alt="MRX7014's GitHub stats">
+  </picture>
+</p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/trophies.svg" width="640" alt="trophies"></p>
-
-<p align="center"><img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/langs.svg" width="640" alt="langs"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=mrx7014&layout=compact&langs_count=8&theme=catppuccin_mocha&hide_border=true">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mrx7014&layout=compact&langs_count=8&theme=catppuccin_mocha&hide_border=true" alt="Most used languages">
+  </picture>
+</p>
 
 <img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/wave.svg" width="760" alt="">

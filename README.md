@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/terminal.svg" width="640" alt="mrx7014: Android developer from Egypt">
+<img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/wave.svg" width="760" alt="">
+
+<img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/terminal.svg" width="760" alt="mrx7014: Android developer from Egypt">
 
 [![Website](https://img.shields.io/badge/Website-cba6f7?style=for-the-badge&logo=githubpages&logoColor=1e1e2e)](https://mrx7014.github.io) [![Telegram](https://img.shields.io/badge/Telegram-89b4fa?style=for-the-badge&logo=telegram&logoColor=1e1e2e)](https://t.me/mrxlabx) [![Reddit](https://img.shields.io/badge/Reddit-a6e3a1?style=for-the-badge&logo=reddit&logoColor=1e1e2e)](https://www.reddit.com/user/mrx70140x/) [![Instagram](https://img.shields.io/badge/Instagram-fab387?style=for-the-badge&logo=instagram&logoColor=1e1e2e)](https://www.instagram.com/kareemthegreatt)
 
-![Followers](https://img.shields.io/github/followers/mrx7014?style=for-the-badge&logo=github&logoColor=cba6f7&label=Followers&labelColor=1e1e2e&color=cba6f7) ![Stars](https://img.shields.io/github/stars/mrx7014?affiliations=OWNER?style=for-the-badge&logo=starship&logoColor=f9e2af&label=Stars&labelColor=1e1e2e&color=f9e2af) ![SSH-Kali forks](https://img.shields.io/github/forks/mrx7014/SSH-KaliLinux?style=for-the-badge&logo=github&logoColor=89b4fa&label=SSH-Kali%20forks&labelColor=1e1e2e&color=89b4fa) ![Last commit](https://img.shields.io/github/last-commit/mrx7014/Aivo?style=for-the-badge&logo=git&logoColor=a6e3a1&label=Last%20commit&labelColor=1e1e2e&color=a6e3a1) ![Profile views](https://komarev.com/ghpvc/?username=mrx7014&style=for-the-badge&color=cba6f7&label=VIEWS)
+![Followers](https://img.shields.io/github/followers/mrx7014?style=for-the-badge&logo=github&logoColor=cba6f7&label=Followers&labelColor=1e1e2e&color=cba6f7) ![Last commit](https://img.shields.io/github/last-commit/mrx7014/Aivo?style=for-the-badge&logo=git&logoColor=a6e3a1&label=Last%20commit&labelColor=1e1e2e&color=a6e3a1) ![Profile views](https://komarev.com/ghpvc/?username=mrx7014&style=for-the-badge&color=cba6f7&label=VIEWS)
 
 </div>
 
@@ -18,6 +20,8 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 - 🤝 Part of [FOSS-Egypt](https://github.com/FOSS-Egypt)
 
 ## 🛠️ Toolbox
+
+<p align="center"><img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/ticker.svg" width="760" alt="Tools"></p>
 
 **Languages**
 
@@ -43,6 +47,9 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 |:--|:--|:-:|
 | [**Aivo**](https://github.com/mrx7014/Aivo) | Private, native AI chat client with Arabic and English | ![stars](https://img.shields.io/github/stars/mrx7014/Aivo?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**dlpDroid**](https://github.com/mrx7014/dlpDroid) | yt-dlp GUI built with Jetpack Compose | ![stars](https://img.shields.io/github/stars/mrx7014/dlpDroid?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**AppsPorter**](https://github.com/mrx7014/AppsPorter) | Porting OEM apps between devices (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/AppsPorter?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Flow**](https://github.com/mrx7014/Flow) | YouTube and YT Music client (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/Flow?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**overlay-translator**](https://github.com/mrx7014/overlay-translator) | On-screen translator, no root (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/overlay-translator?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
 ### 🧩 Modules and patches
 
@@ -51,6 +58,10 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**SpoofingCollection**](https://github.com/mrx7014/SpoofingCollection) | Device spoofing with Magisk and LSPosed | ![stars](https://img.shields.io/github/stars/mrx7014/SpoofingCollection?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**MRXHalawa-Patches**](https://github.com/mrx7014/MRXHalawa-Patches) | My own app patches | ![stars](https://img.shields.io/github/stars/mrx7014/MRXHalawa-Patches?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**mrxhalawa-patches-module**](https://github.com/mrx7014/mrxhalawa-patches-module) | Root module builds for the patches | ![stars](https://img.shields.io/github/stars/mrx7014/mrxhalawa-patches-module?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Samsung_KernelSU_SUSFS**](https://github.com/mrx7014/Samsung_KernelSU_SUSFS) | Samsung kernels with KernelSU and SUSFS (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/Samsung_KernelSU_SUSFS?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Samsung_Kernels**](https://github.com/mrx7014/Samsung_Kernels) | Samsung kernel sources (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/Samsung_Kernels?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**nomount**](https://github.com/mrx7014/nomount) | VFS path redirection for Android kernels (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/nomount?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**specter**](https://github.com/mrx7014/specter) | Play Integrity and root hiding stack (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/specter?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
 ### 🐧 Termux and Linux
 
@@ -63,6 +74,9 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**android_ndk_sdk_installer**](https://github.com/mrx7014/android_ndk_sdk_installer) | Android NDK and SDK installer for Linux | ![stars](https://img.shields.io/github/stars/mrx7014/android_ndk_sdk_installer?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**NoSleep-Termux**](https://github.com/mrx7014/NoSleep-Termux) | Keeps Termux awake in the background | ![stars](https://img.shields.io/github/stars/mrx7014/NoSleep-Termux?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**SPSS_Android**](https://github.com/mrx7014/SPSS_Android) | Installs IBM SPSS on Android | ![stars](https://img.shields.io/github/stars/mrx7014/SPSS_Android?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Droidspaces-rootfs-Desktop-builder**](https://github.com/mrx7014/Droidspaces-rootfs-Desktop-builder) | Desktop rootfs builder for Droidspaces (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/Droidspaces-rootfs-Desktop-builder?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Iris-AI_TERMUX-NATIVE**](https://github.com/mrx7014/Iris-AI_TERMUX-NATIVE) | Iris AI running natively in Termux (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/Iris-AI_TERMUX-NATIVE?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**fart-it**](https://github.com/mrx7014/fart-it) | Find and replace text from the command line (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/fart-it?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
 ### ☁️ Servers and cloud
 
@@ -72,6 +86,8 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**FreeServer-JupyterNotebook**](https://github.com/mrx7014/FreeServer-JupyterNotebook) | Linux server through Jupyter notebooks | ![stars](https://img.shields.io/github/stars/mrx7014/FreeServer-JupyterNotebook?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**Servers-Setup-Script**](https://github.com/mrx7014/Servers-Setup-Script) | Server setup script | ![stars](https://img.shields.io/github/stars/mrx7014/Servers-Setup-Script?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**QuickDesk**](https://github.com/mrx7014/QuickDesk) | Disposable remote desktop in one command | ![stars](https://img.shields.io/github/stars/mrx7014/QuickDesk?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Crave-Fixer**](https://github.com/mrx7014/Crave-Fixer) | Fixes for working on Crave servers | ![stars](https://img.shields.io/github/stars/mrx7014/Crave-Fixer?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**Crave-SuperUser**](https://github.com/mrx7014/Crave-SuperUser) | Ubuntu in QEMU without limits | ![stars](https://img.shields.io/github/stars/mrx7014/Crave-SuperUser?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
 ### 🌐 Web, bots and utilities
 
@@ -87,6 +103,8 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**estock-pharmacy-mobile**](https://github.com/mrx7014/estock-pharmacy-mobile) | Mobile pharmacy inventory app | ![stars](https://img.shields.io/github/stars/mrx7014/estock-pharmacy-mobile?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**yt-dlp-android**](https://github.com/mrx7014/yt-dlp-android) | yt-dlp on Android | ![stars](https://img.shields.io/github/stars/mrx7014/yt-dlp-android?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**Verifone_Vx520_Firmware**](https://github.com/mrx7014/Verifone_Vx520_Firmware) | Firmware for the Vx520 payment terminal | ![stars](https://img.shields.io/github/stars/mrx7014/Verifone_Vx520_Firmware?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**gruvbox-plus-icon-pack**](https://github.com/mrx7014/gruvbox-plus-icon-pack) | Android icon pack dashboard (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/gruvbox-plus-icon-pack?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**mkbsd**](https://github.com/mrx7014/mkbsd) | Wallpaper downloader (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/mkbsd?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
 ## 📊 Stats
 
@@ -96,3 +114,4 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 
 <p align="center"><img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/langs.svg" width="640" alt="langs"></p>
 
+<img src="https://raw.githubusercontent.com/mrx7014/mrx7014/master/assets/wave.svg" width="760" alt="">

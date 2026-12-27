@@ -11,6 +11,7 @@ def T(x, y, s, z, c=TEXT, w=500, a="start"):
 
 def save(name, h, title, body):
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="{h}" viewBox="0 0 640 {h}" font-family="ui-monospace,Menlo,Consolas,monospace">'
+           '<style>.f{animation:f 3s ease-in-out infinite}@keyframes f{50%{transform:translateY(-6px)}}.p{animation:p 2.5s ease-in-out infinite}@keyframes p{50%{opacity:.6}}.g{animation:g 3s linear infinite}@keyframes g{from{transform:translateX(-120px)}to{transform:translateX(760px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>'
            f'<rect width="640" height="{h}" rx="16" fill="{BASE}"/>' + T(24, 38, title, 22, MAUVE, 700) + body + "</svg>")
     open(f"assets/{name}.svg", "w", encoding="utf-8").write(svg)
 
@@ -19,7 +20,8 @@ def draw(d):
     for i, (label, value) in enumerate(d["stats"]):
         x, y = 16 + (i % 3) * 205, 58 + (i // 3) * 96
         body += f'<rect x="{x}" y="{y}" width="198" height="86" rx="12" fill="{S0}"/>'
-        body += T(x + 99, y + 42, value, 32, COL[i % 8], 800, "middle") + T(x + 99, y + 68, label, 15, SUB, 500, "middle")
+        body += f'<g class="p" style="animation-delay:{i*.3}s">' + T(x + 99, y + 42, value, 32, COL[i % 8], 800, "middle") + "</g>"
+        body += T(x + 99, y + 68, label, 15, SUB, 500, "middle")
     save("stats", 58 + (len(d["stats"]) + 2) // 3 * 96 + 6, "GitHub stats", body)
 
     body = ""
@@ -28,9 +30,9 @@ def draw(d):
         rank = sum(value >= s for s in steps)
         name, c = [("Starter", SUB), ("Bronze", PEACH), ("Silver", BLUE), ("Gold", YEL), ("Mocha", MAUVE)][rank]
         body += f'<rect x="{x}" y="{y}" width="198" height="166" rx="12" fill="{MANTLE}" stroke="{c}" stroke-width="2"/>'
-        body += (f'<g transform="translate({x+99} {y+16})" fill="{c}"><path d="M-22 0H22V16A22 22 0 0 1 -22 16Z"/>'
+        body += (f'<g class="f" style="animation-delay:{i*.4}s"><g transform="translate({x+99} {y+16})" fill="{c}"><path d="M-22 0H22V16A22 22 0 0 1 -22 16Z"/>'
                  f'<path d="M-22 6C-40 6 -36 28 -18 28M22 6C40 6 36 28 18 28" fill="none" stroke="{c}" stroke-width="5"/>'
-                 '<path d="M-5 36H5V48H16V56H-16V48H-5Z"/></g>')
+                 '<path d="M-5 36H5V48H16V56H-16V48H-5Z"/></g></g>')
         body += T(x + 99, y + 100, label, 17, TEXT, 700, "middle") + T(x + 99, y + 128, value, 24, c, 800, "middle")
         body += T(x + 99, y + 152, name, 14, SUB, 500, "middle")
     save("trophies", 58 + (len(d["trophies"]) + 2) // 3 * 176 + 6, "Trophy shelf", body)
@@ -43,7 +45,8 @@ def draw(d):
         x += w
         lx, ly = 24 + (i % 3) * 205, 110 + (i // 3) * 32
         legend += f'<circle cx="{lx+7}" cy="{ly-5}" r="7" fill="{COL[i % 8]}"/>' + T(lx + 22, ly, f"{lang} {n/total:.0%}", 16)
-    save("langs", 190, "Languages across my repos", body + legend)
+    shine = '<clipPath id="bar"><rect x="24" y="58" width="592" height="18"/></clipPath><g clip-path="url(#bar)"><rect class="g" y="58" width="80" height="18" fill="#fff" opacity=".35"/></g>'
+    save("langs", 190, "Languages across my repos", body + shine + legend)
 
 def make(stars, followers, repos, top, langs, extra=(), extra_trophies=()):
     return {"stats": [("Total stars", stars), ("Followers", followers), ("Own repos", repos), ("Top repo stars", top), *extra],

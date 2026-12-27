@@ -10,6 +10,7 @@ def T(x, y, s, z, c=TEXT, w=500, a="start"):
     return f'<text x="{x}" y="{y}" font-size="{z}" font-weight="{w}" fill="{c}" text-anchor="{a}">{escape(str(s))}</text>'
 
 def save(name, h, title, body):
+    os.makedirs("assets", exist_ok=True)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="{h}" viewBox="0 0 640 {h}" font-family="ui-monospace,Menlo,Consolas,monospace">'
            '<style>.f{animation:f 3s ease-in-out infinite}@keyframes f{50%{transform:translateY(-6px)}}.p{animation:p 2.5s ease-in-out infinite}@keyframes p{50%{opacity:.6}}.g{animation:g 3s linear infinite}@keyframes g{from{transform:translateX(-120px)}to{transform:translateX(760px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>'
            f'<rect width="640" height="{h}" rx="16" fill="{BASE}"/>' + T(24, 38, title, 22, MAUVE, 700) + body + "</svg>")
@@ -37,6 +38,10 @@ def draw(d):
         body += T(x + 99, y + 152, name, 14, SUB, 500, "middle")
     save("trophies", 58 + (len(d["trophies"]) + 2) // 3 * 176 + 6, "Trophy shelf", body)
 
+    if not d["langs"]:
+        save("langs", 190, "Languages across my repos",
+             T(24, 58, "No language data yet", 16, SUB))
+        return
     total = sum(n for _, n in d["langs"])
     x, body, legend = 24, "", ""
     for i, (lang, n) in enumerate(d["langs"]):
@@ -55,9 +60,15 @@ def make(stars, followers, repos, top, langs, extra=(), extra_trophies=()):
             "langs": langs}
 
 def api(url, payload=None):
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN is required")
     req = urllib.request.Request("https://api.github.com/" + url, data=json.dumps(payload).encode() if payload else None,
-                                 headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"]})
-    return json.load(urllib.request.urlopen(req, timeout=30))
+                                 headers={"Authorization": "Bearer " + token,
+                                          "Accept": "application/vnd.github+json",
+                                          "User-Agent": "mrx7014-profile-stats"})
+    with urllib.request.urlopen(req, timeout=30) as response:
+        return json.load(response)
 
 def live():
     user = api(f"users/{USER}")
@@ -84,7 +95,8 @@ def live():
     years = dt.date.today().year - int(user["created_at"][:4])
     prs, total = u["pullRequests"]["totalCount"], cal["totalContributions"]
     return make(sum(r["stargazers_count"] for r in own), user["followers"], len(own),
-                max(r["stargazers_count"] for r in own), sorted(count.items(), key=lambda k: -k[1])[:6],
+                max((r["stargazers_count"] for r in own), default=0),
+                sorted(count.items(), key=lambda k: -k[1])[:6],
                 [("Contributions, 1y", total), ("Longest streak, days", best)],
                 [("Contributions", total, (50, 250, 1000, 3000)), ("Pull requests", prs, (1, 10, 50, 200)), ("Years on GitHub", years, (1, 3, 5, 10))])
 

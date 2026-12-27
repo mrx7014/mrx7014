@@ -76,6 +76,12 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**Iris-AI_TERMUX-NATIVE**](https://github.com/mrx7014/Iris-AI_TERMUX-NATIVE) | Iris AI running natively in Termux (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/Iris-AI_TERMUX-NATIVE?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**fart-it**](https://github.com/mrx7014/fart-it) | Find and replace text from the command line (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/fart-it?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
+### 🪟 Windows utilities
+
+| Project | What it does | Stars |
+|:--|:--|:-:|
+| [**admin-bypass**](https://github.com/mrx7014/admin-bypass) | Launches Windows apps at the caller's privilege level without requesting elevation | ![stars](https://img.shields.io/github/stars/mrx7014/admin-bypass?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+
 ### ☁️ Servers and cloud
 
 | Project | What it does | Stars |

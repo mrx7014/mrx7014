@@ -108,8 +108,8 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=mrx7014&show_icons=true&include_all_commits=true&rank_icon=github&theme=catppuccin_mocha&hide_border=true">
-    <img src="https://github-stats-extended.vercel.app/api?username=mrx7014&show_icons=true&include_all_commits=true&rank_icon=github&theme=catppuccin_mocha&hide_border=true" alt="MRX7014's GitHub stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=mrx7014&show_icons=true&include_all_commits=true&rank_icon=github&theme=catppuccin_mocha&hide_border=true&show=reviews,prs,prs_merged,prs_merged_percentage,issues,discussions_started,discussions_answered">
+    <img src="https://github-stats-extended.vercel.app/api?username=mrx7014&show_icons=true&include_all_commits=true&rank_icon=github&theme=catppuccin_mocha&hide_border=true&show=reviews,prs,prs_merged,prs_merged_percentage,issues,discussions_started,discussions_answered" alt="MRX7014's GitHub stats">
   </picture>
 </p>
 

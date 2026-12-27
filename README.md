@@ -47,6 +47,7 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**dlpDroid**](https://github.com/mrx7014/dlpDroid) | yt-dlp GUI built with Jetpack Compose | ![stars](https://img.shields.io/github/stars/mrx7014/dlpDroid?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**AppsPorter**](https://github.com/mrx7014/AppsPorter) | Porting OEM apps between devices (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/AppsPorter?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**Flow**](https://github.com/mrx7014/Flow) | YouTube and YT Music client (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/Flow?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**NagramXF-SFW**](https://github.com/mrx7014/NagramXF-SFW) | NagramXF fork with configurable NSFW media filtering | ![stars](https://img.shields.io/github/stars/mrx7014/NagramXF-SFW?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**overlay-translator**](https://github.com/mrx7014/overlay-translator) | On-screen translator, no root (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/overlay-translator?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 
 ### 🧩 Modules and patches
@@ -103,6 +104,7 @@ I’m **MRX7014**, an Android developer from Egypt. I like taking Android apart:
 | [**Equlizer-Extention**](https://github.com/mrx7014/Equlizer-Extention) | Echo, reverb and bass boost for YouTube | ![stars](https://img.shields.io/github/stars/mrx7014/Equlizer-Extention?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**FontMerger**](https://github.com/mrx7014/FontMerger) | Merges fonts into one | ![stars](https://img.shields.io/github/stars/mrx7014/FontMerger?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**WebGetter**](https://github.com/mrx7014/WebGetter) | Gets a website’s source code (FOSS-Egypt fork) | ![stars](https://img.shields.io/github/stars/mrx7014/WebGetter?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
+| [**WebGetter-Website**](https://github.com/mrx7014/WebGetter-Website) | [Live web interface](https://webgetter.vercel.app) for retrieving website source (fork) | ![stars](https://img.shields.io/github/stars/mrx7014/WebGetter-Website?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**TGCleaner-BOT**](https://github.com/mrx7014/TGCleaner-BOT) | Removes non-admin members from Telegram groups | ![stars](https://img.shields.io/github/stars/mrx7014/TGCleaner-BOT?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**estock-pharmacy-mobile**](https://github.com/mrx7014/estock-pharmacy-mobile) | Mobile pharmacy inventory app | ![stars](https://img.shields.io/github/stars/mrx7014/estock-pharmacy-mobile?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
 | [**yt-dlp-android**](https://github.com/mrx7014/yt-dlp-android) | yt-dlp on Android | ![stars](https://img.shields.io/github/stars/mrx7014/yt-dlp-android?style=flat-square&label=&color=a6e3a1&labelColor=1e1e2e) |
